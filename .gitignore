@@ -25,13 +25,11 @@ tags
 
 # Ignore IDE-specific files.
 /.idea/
-/.vscode
 
 # Ignore OS-specific files.
 *.DS_Store
 
 # Ignore dotenv files.
-.env*
 
 # Ignore public packs.
 /public/packs
@@ -59,3 +57,4 @@ lerna-debug.log
 
 # Ignore test flipper store
 flipper.pstore
+config.bat
